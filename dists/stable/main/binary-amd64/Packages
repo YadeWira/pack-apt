@@ -382,6 +382,25 @@ Description: Lossless MPEG audio compressor (MP3/MP2/MP1)
  for bit. Embedded ID3v2 JPEG/PNG cover art is recompressed too, via
  the sibling packJPG and packPNG libraries.
 
+Package: packmp3
+Version: 3.0h
+Architecture: amd64
+Maintainer: Yade Bravo <https://github.com/YadeWira/packMP3>
+Installed-Size: 6464
+Depends: libc6, libstdc++6, zlib1g, liblzma5
+Filename: pool/main/packmp3_3.0h_amd64.deb
+Size: 2166436
+MD5sum: b2d01313c1a76f7c521348e5f77dcce5
+SHA1: 52393002a3059ed82767c1118f9b420717cf1862
+SHA256: 63affd19a4ff1cce873f8ab7865efa29ce11f81c9fe53769ad860fad577eda1a
+Section: utils
+Priority: optional
+Description: Lossless MPEG audio compressor (MP3/MP2/MP1)
+ packMP3 losslessly recompresses MP3 (Layer III), MP2 (Layer II) and
+ MP1 (Layer I) audio files, reconstructing the exact original file bit
+ for bit. Embedded ID3v2 JPEG/PNG cover art is recompressed too, via
+ the sibling packJPG and packPNG libraries.
+
 Package: packpng
 Version: 2.0c
 Architecture: amd64
