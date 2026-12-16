@@ -569,3 +569,20 @@ Description: Lossless PNG/APNG/JNG/MNG recompressor
  not just the same pixels. Undoes the deflate exactly (preflate) and
  re-stores the image with a real codec (WebP-lossless by default).
 
+Package: packpng
+Version: 2.0n
+Architecture: amd64
+Maintainer: Yade Bravo <https://github.com/YadeWira/packPNG>
+Installed-Size: 9336
+Filename: pool/main/packpng_2.0n_amd64.deb
+Size: 3179192
+MD5sum: 5024dcd79438567f5040b890a2558445
+SHA1: 1e09fab84f09482d827b8807fc7d4a858f4a4e81
+SHA256: fcb0c9b505c320892eefaf856fc2a8faedce4decdf5406ce3da8472188e88032
+Section: utils
+Priority: optional
+Description: Lossless PNG/APNG/JNG/MNG recompressor
+ packPNG reconstructs the byte-identical original file (same SHA-256),
+ not just the same pixels. Undoes the deflate exactly (preflate) and
+ re-stores the image with a real codec (WebP-lossless by default).
+
