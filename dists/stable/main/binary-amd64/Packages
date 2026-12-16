@@ -211,6 +211,26 @@ Description: MPEG Audio Layer I/II lossless transform + compression
  .
  Includes CLI tool, static library (libpackmp2.a), and C header.
 
+Package: packmp2
+Version: 0.8.3
+Architecture: amd64
+Maintainer: Tovy <packmp2@yadewira.github.io>
+Depends: libc6 (>= 2.34), libstdc++6 (>= 5)
+Filename: pool/main/packmp2_0.8.3_amd64.deb
+Size: 468900
+MD5sum: 7c14cbb37d6fb46fbbd1cd80862c91c9
+SHA1: 03babfe90679be81e8f2d9a009deccc1e023253a
+SHA256: 614a77b707413eecbcc4947ee492834b719152d987f2da02ee5361a61d7f71ea
+Section: utils
+Priority: optional
+Homepage: https://github.com/YadeWira/packMP2
+Description: MPEG Audio Layer I/II lossless transform + compression
+ packMP2 reorders MPEG Layer I/II audio frames into the structured um2
+ format and compresses them with zstd (fast, ~90%) or zpaq context-mixing
+ (best, ~81%, matches lpaq8). Fully lossless — roundtrip is byte-exact.
+ .
+ Includes CLI tool, static library (libpackmp2.a), and C header.
+
 Package: packmp3
 Version: 3.0
 Architecture: amd64
