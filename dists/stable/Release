@@ -5,20 +5,20 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: Shared apt repository for packJPG, packMP3, packMP2, packPNG
-Date: Wed, 16 Dec 2026 22:34:17 +0000
+Date: Thu, 17 Dec 2026 00:26:42 +0000
 MD5Sum:
- 7bbb6fcaae36936b629766fb2637b2a0              235 Release
- 05c30233741e81207fcc250e44642076            24086 main/binary-amd64/Packages
- a26584af3130811e4aeaf2c5618c29e8             4836 main/binary-amd64/Packages.gz
+ 3cb24ff8892f6edeb58c421ace99d421              235 Release
+ 471756983e17a810bf69647b4080b409            24828 main/binary-amd64/Packages
+ 9d5507aa7ca5b49ce81592b1144ff27f             4942 main/binary-amd64/Packages.gz
 SHA1:
- cb6f6e9d850a9c81099f6dbcc8d2fc64035af639              235 Release
- 309e5e37b70acb60255fe34c707de0619b73ff6f            24086 main/binary-amd64/Packages
- e7debe49e7e13e40c1182e4faf175e535fe06305             4836 main/binary-amd64/Packages.gz
+ d014d31a1e0163db9f27412d1a7f05e4c6f65f4a              235 Release
+ 1fdccaa32067beed8fbe30b91b3b0c43c442b014            24828 main/binary-amd64/Packages
+ e2ccd385c82442feb562d3464b1bcba662df5a60             4942 main/binary-amd64/Packages.gz
 SHA256:
- 8187338665beca1a1fbc7fb48506ae7e62a861fa00994d52615f4395c5aa8a31              235 Release
- 89357bc26f46a2c17e86a3cf9d64ed8b443bc4fcb009b877126c2f8a7fe7c147            24086 main/binary-amd64/Packages
- 07199d283ca1d94fce4d904fd33f44240c6115e5ba9cbe159853761bb94a844c             4836 main/binary-amd64/Packages.gz
+ 21c7d7acce2dde6581c4fba113ee76e1b7328d0b75c43267df2bc0b2a1526c38              235 Release
+ 71a7063362418dcf57dcc1236e05c23ec6aa0675e48f772620fe97d1a5c9ef0d            24828 main/binary-amd64/Packages
+ 3fb50f9fa6bfef59625ec690f2985cafca4ee19b87fddd3b6030fdf4c17b6ff4             4942 main/binary-amd64/Packages.gz
 SHA512:
- 48de84e2b7b05154618116857fc0bbe6b915c38ca4773f42e59deb022eb9ae662647b9961f596703ef2778369d6e6f9ca891bdc54fe867f0f34b256da05e534b              235 Release
- a01830b71c1b5a07de5c460ee0dcceeb92154974c5f9c82d0b9bfc04c4307b93896e1f3e5485c62e9d4b3b3a116d997ac8f454b344528a1d89d271dab6d3e81d            24086 main/binary-amd64/Packages
- 9767c26fb923dd2de11f034860cd2577ed1975753a044eaf30bf9daefbe41915cdf217b397789858d8fdc9cd9a2e8b40724cf0765e26e3a9be70a15961ad1ee2             4836 main/binary-amd64/Packages.gz
+ 6f89af8a8b8ceca6adf4d63d5f1d1b5dd97ba870ae7adfe17997d2991276c1d5a6cccab1d995ac8c108bbec63f70112d85507e7c2b05cac4cb4d124896a9557a              235 Release
+ 96babb956c82ef46229fefe667fbb6a57d5af30eabb753f3611eccaebe8bf5c16f299d253e7a34c167c120bcb2dc0f0b60315af37ff3eb6bf0ec419e38acef11            24828 main/binary-amd64/Packages
+ 59b35f0f6a6c062a82957186724b717ecbe392eaca87d35fad67e8ed5af48f2821933bf3464ed367d2fba04c40b1a9bbb68bb55c060bdfa2bba219a16d8e6053             4942 main/binary-amd64/Packages.gz
