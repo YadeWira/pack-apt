@@ -257,10 +257,10 @@ Architecture: amd64
 Maintainer: Tovy <packmp2@yadewira.github.io>
 Depends: libc6 (>= 2.34), libstdc++6 (>= 5)
 Filename: pool/main/packmp2_0.8.5_amd64.deb
-Size: 469516
-MD5sum: fb20975fb15cba6efe5bb070606e373c
-SHA1: cd6e7289593dc0c0a453816a455d7df24182437f
-SHA256: fa2f4e7b6103ad1c2122ddc487d396203b21c5d9537b90218949ac07510c1fcd
+Size: 632918
+MD5sum: c2f0460d559b669e2c0565ddee1abf9c
+SHA1: f779854b33372271fe45351fa566987e5430485c
+SHA256: 893442c9e2243fabf703843fc447451ba707111bc93386b592cc34bdeaf1be32
 Section: utils
 Priority: optional
 Homepage: https://github.com/YadeWira/packMP2
